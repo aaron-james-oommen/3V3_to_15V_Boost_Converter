@@ -1,0 +1,17 @@
+# 3.3V to 15V Boost Converter
+
+Designed using TPS61178RNWT synchronous boost converter IC.
+
+## Specifications
+- Input Voltage: 3.3V
+- Output Voltage: 15V
+- Output Current: 1A
+- Switching Frequency: 400kHz
+
+## Software Used
+- KiCad
+
+## Features
+- Compact PCB
+- DRC passed
+- High efficiency design
